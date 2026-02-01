@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Chiku ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #fff;
+        }
+        h1 {
+            font-size: 3em;
+        }
+        h2 {
+            font-size: 2em;
+            margin-top: 10px;
+        }
+        p {
+            font-size: 1.4em;
+            max-width: 650px;
+            margin: auto;
+        }
+        .heart {
+            font-size: 80px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        .box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+        }
+        button {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            background: #ff4b6e;
+            color: white;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #ff1e4d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heart">❤️</div>
+
+    <h1>Happy Valentine’s Day</h1>
+    <h2>My Chiku (Sutirtha) 💕</h2>
+
+    <div class="box">
+        <p>
+            Chiku, loving you feels like something I’ve been doing for a thousand years 💖<br><br>
+            You are my comfort, my smile, my safe place.<br>
+            Every heartbeat of mine whispers your name 🥰<br><br>
+            So today, and always…
+        </p>
+
+        <button onclick="playMusic()">Will you be my Valentine? 💌</button>
+    </div>
+
+    <!-- Music -->
+    <audio id="song">
+        <source src="thousand-years.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function playMusic() {
+            document.getElementById("song").play();
+            alert("YAY! 💖 I knew it! Happy Valentine’s Day, my love 😘");
+        }
+    </script>
+
+</body>
+</html>
